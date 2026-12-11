@@ -15,6 +15,6 @@
     "style.css"
   ],
   "scripts": {
-    "serve": "npx lif-kernel serve.js -p 1801"
+    "serve": "npx lif-kernel serve -p 1801"
   }
 }
